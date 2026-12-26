@@ -201,8 +201,8 @@ CUDA_VISIBLE_DEVICES=0 python main.py --task enhance --mode test --opt options/t
 | Low-light enhancement | LOL-v2-Synthetic | LOL-v2-Synthetic | [Models & results](https://pan.baidu.com/s/1bPD69WYEbDRMIPhUVCdJMQ) (code: `a4r4`) |
 | Rain streak removal | Rain13K | Test100, Rain100H, Rain100L, Test1200, Test2800 | [Models & results](https://pan.baidu.com/s/1WDROnwPjT8WMAZtl_F7ZOg) (code: `8jf2`) |
 | Raindrop removal | Raindrop training set | Raindrop-A, Raindrop-B | [Models & results](https://pan.baidu.com/s/1-BlJ3c00GGUbzarwCeG1tQ) (code: `hs0z`) |
-| Image dehazing | RESIDE-6K | RESIDE-6K | Coming soon |
-| Image dehazing | Haze4K | Haze4K | Coming soon |
+| Image dehazing | RESIDE-6K | RESIDE-6K | [Models](https://pan.baidu.com/s/1MTT8a2cwES6Ra4OZM0TlVg) (code: `n403`) |
+| Image dehazing | Haze4K | Haze4K | [Models](https://pan.baidu.com/s/1MTT8a2cwES6Ra4OZM0TlVg) (code: `n403`) |
 
 ## Results
 #### Low-light enhancement
